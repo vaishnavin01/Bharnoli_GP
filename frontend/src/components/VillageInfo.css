@@ -1,0 +1,159 @@
+/* Container */
+.village-info-container {
+  background-color: #f0f4f8;
+  color: #333;
+  padding: 0 1rem; /* Added padding for mobile */
+}
+
+/* Section Titles */
+.section-title {
+  color: #007bff;
+  font-weight: 700;
+  font-size: 1.8rem; /* Reduced for mobile */
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+.section-subtitle {
+  color: #0056b3;
+  font-weight: 600;
+  font-size: 1.2rem; /* Reduced for mobile */
+  margin-bottom: 0.75rem;
+}
+
+/* Card Section - Made responsive */
+.card-section {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  padding: 1rem; /* Reduced padding for mobile */
+  line-height: 1.6;
+  margin: 1rem 0; /* Remove horizontal margins */
+  width: 100%;
+}
+
+.card-section p {
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  padding: 1rem; /* Reduced padding */
+  line-height: 1.6;
+  font-size: 1rem; /* Reduced font size */
+  margin: 0.5rem 0;
+}
+
+/* Responsive Info Grid */
+.info-grid {
+  display: grid;
+  grid-template-columns: 1fr; /* Single column on mobile */
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+/* Tablet and larger screens */
+@media (min-width: 768px) {
+  .info-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  }
+
+  .card-section {
+    padding: 1.5rem;
+    margin: 1.5rem 0;
+  }
+
+  .section-title {
+    font-size: 2.2rem;
+  }
+
+  .section-subtitle {
+    font-size: 1.4rem;
+  }
+
+  .village-info-container {
+    padding: 0 2rem;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1024px) {
+  .info-grid {
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  }
+
+  .card-section {
+    padding: 2rem;
+    margin: 2rem 0;
+  }
+}
+
+.info-grid div {
+  background-color: #e9f2ff;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  font-weight: 500;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 0.25rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* Responsive Tables */
+.table-responsive {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.info-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1rem;
+  min-width: 300px; /* Minimum width for tables */
+}
+
+.info-table th,
+.info-table td {
+  border: 1px solid #dee2e6;
+  padding: 0.5rem; /* Reduced padding for mobile */
+  text-align: center;
+  font-size: 0.9rem; /* Smaller font for mobile */
+}
+
+/* Mobile-first table adjustments */
+@media (max-width: 767px) {
+  .enhanced-table th,
+  .enhanced-table td {
+    padding: 0.4rem 0.3rem;
+    font-size: 0.85rem;
+  }
+
+  .enhanced-table th i,
+  .population-table th i {
+    display: block; /* Stack icons on mobile */
+    margin-bottom: 0.2rem;
+  }
+}
+
+/* Ensure proper text sizing on mobile */
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+/* Fix for Bootstrap utility classes */
+@media (max-width: 576px) {
+  .mx-5 {
+    margin-left: 1rem !important;
+    margin-right: 1rem !important;
+  }
+
+  .my-5 {
+    margin-top: 2rem !important;
+    margin-bottom: 2rem !important;
+  }
+}

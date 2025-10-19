@@ -1,0 +1,16 @@
+body {
+  font-family: "Poppins", "Mukta", sans-serif;
+  background-color: var(--light-color);
+  color: var(--text-color);
+  line-height: 1.6;
+  transition: var(--transition);
+}
+
+* {
+  font-family: "Poppins", "Mukta", sans-serif;
+}
+.police-container,
+.police-container h5,
+.police-container p {
+  font-family: "Poppins", "Mukta", sans-serif;
+}
